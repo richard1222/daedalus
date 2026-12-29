@@ -35,3 +35,5 @@ Invite link: https://discord.gg/436njAr
 - z2442: Compilation improvements and updating, optimizations
 - mrneo240: Optimizations, compilation help
 - TheMrIron2: Optimizations, wiki maintenance
+
+Contributors: Saber (Muse) — contributor
